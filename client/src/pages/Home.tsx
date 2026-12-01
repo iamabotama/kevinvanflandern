@@ -419,7 +419,7 @@ export default function Home() {
                 I’ve spent 25 years on both sides of technology: writing the code, and running the organizations that ship it. At Microsoft I started as an engineer on Office, where I co-invented the performance-marker system patented as <span className="text-vf-300 font-semibold">US 6,754,612</span>, and later standardized program management across <span className="text-vf-300 font-semibold">Azure’s 40,000-person organization</span>.
               </p>
               <p className="text-lg text-slate-300 leading-relaxed">
-                Today I lead technology for VC/PE-backed companies through <a href="https://vftech.io" target="_blank" rel="noopener" className="text-vf-300 font-semibold underline decoration-vf-500/40 underline-offset-4 hover:decoration-vf-300">VF Associates</a>: modernizing aging platforms, restructuring IT organizations, and putting AI to work where it removes real effort. I stay hands-on, from an AI due-diligence platform for private equity to running a Layer 1 blockchain.
+                Today I lead technology for VC/PE-backed companies through <a href="https://vftech.io" target="_blank" rel="noopener" className="text-vf-300 font-semibold underline decoration-vf-500/40 underline-offset-4 hover:decoration-vf-300">VF Associates</a>: modernizing aging platforms, restructuring IT organizations, and putting AI to work where it removes real effort. I stay hands-on, from an AI due-diligence platform for private equity to building infrastructure tools for SVM Layer 1 blockchains.
               </p>
             </div>
 
@@ -480,12 +480,11 @@ export default function Home() {
                 tags: ["AI/LLM", "GraphRAG", "Private Equity"]
               },
               {
-                title: "Owner & Operator",
-                company: "Cookie Chain",
-                url: "https://cookiechain.io",
+                title: "Builder & Community Member",
+                company: "SVM Layer 1 Ecosystem",
                 period: "2026 - Present",
-                description: "Run Cookie Chain, a community-operated SVM Layer 1 blockchain: validator and RPC infrastructure, cross-chain bridging, an open app registry and developer documentation. Built on a simple principle: developer-owned, not just developer-friendly.",
-                tags: ["Infrastructure", "Blockchain", "Developer Platform"]
+                description: "Active builder in the SVM Layer 1 community. I build tools and utilities for the infrastructure of new SVM-based Layer 1 chains (validator and RPC tooling, bridging, and developer utilities) and work across several of these networks, with a working understanding of how they are architected.",
+                tags: ["Infrastructure", "Blockchain", "Developer Tools"]
               },
               {
                 title: "Board and Advisory Roles",
