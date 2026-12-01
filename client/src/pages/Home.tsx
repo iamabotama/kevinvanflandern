@@ -480,13 +480,6 @@ export default function Home() {
                 tags: ["AI/LLM", "GraphRAG", "Private Equity"]
               },
               {
-                title: "Builder & Community Member",
-                company: "SVM Layer 1 Ecosystem",
-                period: "2026 - Present",
-                description: "Active builder in the SVM Layer 1 community. I build tools and utilities for the infrastructure of new SVM-based Layer 1 chains (validator and RPC tooling, bridging, and developer utilities) and work across several of these networks, with a working understanding of how they are architected.",
-                tags: ["Infrastructure", "Blockchain", "Developer Tools"]
-              },
-              {
                 title: "Board and Advisory Roles",
                 company: "Meta Research · Frogice Inc (Kentucky)",
                 period: "Present",
@@ -520,6 +513,13 @@ export default function Home() {
                 period: "1996 - 2000",
                 description: "Co-invented the performance-testing harness used across the Office suite (US 6,754,612), injecting performance markers into compiled code. Built a self-healing test lab of 100+ machines.",
                 tags: ["Performance Engineering", "Patents", "Test Automation"]
+              },
+              {
+                title: "Builder & Community Member",
+                company: "SVM Layer 1 Ecosystem",
+                period: "2026 - Present",
+                description: "Active builder in the SVM Layer 1 community. I build tools and utilities for the infrastructure of new SVM-based Layer 1 chains (validator and RPC tooling, bridging, and developer utilities) and work across several of these networks, with a working understanding of how they are architected.",
+                tags: ["Infrastructure", "Blockchain", "Developer Tools"]
               }
             ].map((job, index) => (
               <Card key={index} className="bg-slate-800/30 border-vf-500/20 hover:border-vf-500/40 transition-all backdrop-blur-sm hover:shadow-lg hover:shadow-vf-500/10 rounded-2xl">
